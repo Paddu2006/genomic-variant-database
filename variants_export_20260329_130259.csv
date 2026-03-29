@@ -1,0 +1,26 @@
+ID,Chrom,Position,RSID,Ref,Alt,Gene,Disease,Significance,Frequency,Notes,Date Added
+16,chr1,925952,rs1234567,G,A,,,Unknown,0.0,,2026-03-29 13:02:44
+17,chr1,931279,rs2345678,C,T,,,Unknown,0.0,,2026-03-29 13:02:44
+10,chr1,11796321,rs1801133,G,A,MTHFR,Cardiovascular disease,Likely benign,0.35,Common variant C677T,2026-03-29 13:01:11
+11,chr1,11796321,rs1801131,T,G,MTHFR,Neural tube defects,Uncertain significance,0.28,A1298C variant,2026-03-29 13:01:11
+14,chr11,5246696,rs334,A,T,HBB,Sickle cell anemia,Pathogenic,0.04,HbS mutation,2026-03-29 13:01:11
+22,chr11,5678901,rs7890123,A,T,,,Unknown,0.0,,2026-03-29 13:02:44
+5,chr12,25398284,rs121913529,C,A,KRAS,Colorectal cancer,Pathogenic,0.003,KRAS G12C mutation,2026-03-29 13:01:11
+3,chr13,32315086,rs80358867,C,T,BRCA2,Breast and ovarian cancer,Pathogenic,0.0005,Nonsense mutation,2026-03-29 13:01:10
+4,chr13,32340300,rs766173,G,A,BRCA2,Breast cancer,Benign,0.05,Common polymorphism,2026-03-29 13:01:11
+7,chr17,7577538,rs28934578,C,T,TP53,Multiple cancers,Pathogenic,0.002,TP53 hotspot mutation,2026-03-29 13:01:11
+1,chr17,41234470,rs80357906,A,G,BRCA1,Breast cancer,Pathogenic,0.001,BRCA1 founder mutation,2026-03-29 13:01:10
+23,chr17,41234470,rs80357906,A,G,,,Unknown,0.0,,2026-03-29 13:02:44
+2,chr17,41245237,rs28897696,G,A,BRCA1,Breast cancer,Likely pathogenic,0.002,Splice site variant,2026-03-29 13:01:10
+24,chr17,41245237,rs28897696,G,A,,,Unknown,0.0,,2026-03-29 13:02:44
+18,chr2,1234567,rs3456789,A,G,,,Unknown,0.0,,2026-03-29 13:02:44
+19,chr2,2345678,rs4567890,T,C,,,Unknown,0.0,,2026-03-29 13:02:44
+12,chr22,19963748,rs4680,G,A,COMT,Psychiatric disorders,Uncertain significance,0.5,Val158Met,2026-03-29 13:01:11
+20,chr3,3456789,rs5678901,G,T,,,Unknown,0.0,,2026-03-29 13:02:44
+9,chr3,10183752,rs1800462,C,T,VHL,Von Hippel-Lindau disease,Likely pathogenic,0.001,VHL syndrome,2026-03-29 13:01:11
+21,chr7,4567890,rs6789012,C,A,,,Unknown,0.0,,2026-03-29 13:02:44
+6,chr7,55249071,rs121434568,C,T,EGFR,Lung cancer,Pathogenic,0.01,EGFR exon 19 deletion,2026-03-29 13:01:11
+15,chr7,117548628,rs113993960,CTT,C,CFTR,Cystic fibrosis,Pathogenic,0.02,F508del most common CF mutation,2026-03-29 13:01:11
+8,chr9,107545497,rs193922376,G,A,TSC1,Tuberous sclerosis,Pathogenic,0.0001,Loss of function,2026-03-29 13:01:11
+25,chrX,1234567,rs9012345,C,T,,,Unknown,0.0,,2026-03-29 13:02:44
+13,chrX,153296777,rs5952223,T,C,F8,Hemophilia A,Pathogenic,0.0001,Factor VIII variant,2026-03-29 13:01:11
